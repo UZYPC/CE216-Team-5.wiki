@@ -7,7 +7,7 @@ This catalog program provides you many options such as categorizing your items b
 
 
 
-# Main screen. 
+# Main screen 
 -In the right there are titled Panes where you can see created types and tags. If you click them, titled pane expends and show their item if they have any.
 
 ![Screenshot (403)](https://user-images.githubusercontent.com/73349492/173194994-1c0e3e4b-d85d-4300-b7d9-52711623337b.png)
