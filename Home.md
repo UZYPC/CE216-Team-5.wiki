@@ -15,6 +15,7 @@ In main screen you can search for everything you created, filter items by their 
 ## Menu Bar
 
 In menu bar you can access creating and editing pages. Also you can print your types and items. In help menu, you can understand how to use the program better.
+
 ![Screenshot (404)](https://user-images.githubusercontent.com/73349492/173254743-441fc7f2-b0ff-4203-a55c-259f4a5eab0c.png)
 
 
