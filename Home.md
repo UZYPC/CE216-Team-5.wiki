@@ -12,6 +12,13 @@ In main screen you can search for everything you created, filter items by their 
 
 ![Screenshot (403)](https://user-images.githubusercontent.com/73349492/173194994-1c0e3e4b-d85d-4300-b7d9-52711623337b.png)
 
+## Menu Bar
+
+In menu bar you can access creating and editing pages. Also you can print your types and items. In help menu, you can understand how to use the program better.
+![Screenshot (404)](https://user-images.githubusercontent.com/73349492/173254743-441fc7f2-b0ff-4203-a55c-259f4a5eab0c.png)
+
+
+
 
 # Types
 
@@ -48,12 +55,18 @@ First select a type, then enter a name for the item. Then attribute values by cl
 In our program, you can delete or edit items. Deleting is straightforward, you just delete the item from the system and the type but editing is about item attribute values.
 You can add-delete-edit type attributes.
 
+You must select a type to get it's items to edit/delete.
+
+![Screenshot (407)](https://user-images.githubusercontent.com/73349492/173254663-ff8547de-2c6d-46b4-856e-5c4a40f836b0.png)
+
 
 # Tags
 
 Tags are for gathering spesific items in one place regardless their type. You can tag your items such as "Favourite","Missing" etc. This will provide you easier access for items in the same spesific cases.
 
 You can tag/untag items in the "Create Item" page.
+
+
 
 
 
