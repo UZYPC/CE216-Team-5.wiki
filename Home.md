@@ -27,7 +27,11 @@ To create a type, first enter a type name, and attribute names to that type. Add
 
 
 ## Editing/Deleting Type
-In our program, you can delete or edit types. Deleting is straightforward, you just delete the type from the system but editing is about 
+In our program, you can delete or edit types. Deleting is straightforward, you just delete the type from the system but editing is about type attributes.
+You can add-delete-edit type attributes.
+
+![Screenshot (406)](https://user-images.githubusercontent.com/73349492/173252691-baa622cd-5ffa-4832-a2a9-307f38ce212e.png)
+
 
 # Items
 Item's are more spesific than types. You add items to their types. For example "Spider Man" is an item for "Movies" type. Item's attribute values should associate with their respected type.
