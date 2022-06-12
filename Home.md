@@ -43,8 +43,11 @@ First select a type, then enter a name for the item. Then attribute values by cl
 
 ![Screenshot (405)](https://user-images.githubusercontent.com/73349492/173239718-0bdb0254-1579-45ec-a12d-aa2be9e06d20.png)
 
+
 ## Editing/Deleting Item
-asdasd
+In our program, you can delete or edit items. Deleting is straightforward, you just delete the item from the system and the type but editing is about item attribute values.
+You can add-delete-edit type attributes.
+
 
 # Tags
 
