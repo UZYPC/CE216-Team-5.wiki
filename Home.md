@@ -27,8 +27,7 @@ To create a type, first enter a type name, and attribute names to that type. Add
 
 
 ## Editing/Deleting Type
-
-sdasddasd
+In our program, you can delete or edit types. Deleting is straightforward, you just delete the type from the system but editing is about 
 
 # Items
 Item's are more spesific than types. You add items to their types. For example "Spider Man" is an item for "Movies" type. Item's attribute values should associate with their respected type.
@@ -39,4 +38,17 @@ You can see your items by searching "item" to the search bar in the main page, o
 First select a type, then enter a name for the item. Then attribute values by clicking "+" icon next to the text field. You can delete attribute names by clicking "-" icon next to the text field. Once everything is done, click "Create Item" button and the item is created.
 
 ![Screenshot (405)](https://user-images.githubusercontent.com/73349492/173239718-0bdb0254-1579-45ec-a12d-aa2be9e06d20.png)
+
+## Editing/Deleting Item
+asdasd
+
+# Tags
+
+Tags are for gathering spesific items in one place regardless their type. You can tag your items such as "Favourite","Missing" etc. This will provide you easier access for items in the same spesific cases.
+
+You can tag/untag items in the "Create Item" page.
+
+
+
+
 
