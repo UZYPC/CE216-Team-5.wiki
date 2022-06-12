@@ -21,5 +21,10 @@ To create a type, first enter a type name, and attribute names to that type. Add
 
 ![Screenshot (404) copy](https://user-images.githubusercontent.com/73349492/173239224-4423fa04-3407-4c06-abcf-74b88049ae65.png)
 
+## asd
 You can see your types by searching "type" to the search bar in the main page, or by clicking "Types" Titled Pane in the left side of the main page.
+
+# Items
+
+Click to the create item tab, or click to the Create menu from the menu bar, and select "Create Item" option. On the left side of the page,first select a type, then enter a name for the item. Then attribute values by clicking "+" icon next to the text field. The user can delete attribute names by clicking "-" icon next to the text field. Once everything is done, click "Create Item" button and the item is created.
 
