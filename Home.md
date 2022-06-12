@@ -21,7 +21,7 @@ To create a type, first enter a type name, and attribute names to that type. Add
 
 ![Screenshot (404) copy](https://user-images.githubusercontent.com/73349492/173239224-4423fa04-3407-4c06-abcf-74b88049ae65.png)
 
-## asd
+### asd
 You can see your types by searching "type" to the search bar in the main page, or by clicking "Types" Titled Pane in the left side of the main page.
 
 # Items
