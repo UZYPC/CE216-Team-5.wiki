@@ -17,14 +17,26 @@ In main screen you can search for everything you created, filter items by their 
 
 Types are general names for their items. For example Books, CDs, DVDs, Movies etc. Every type must have at least one attribute name. These attribute names will associate with types items. For example "Movies" type has attributes such as "Movie Company", "Movie Director", "Movie Type"," Release Date" etc. Once user decides to add items to the "Movies" type, they must associate their items attribute values with types attributes. 
 
+You can see your types by searching "type" to the search bar in the main page, or by clicking "Types" Titled Pane in the left side of the main page.
+
+## Creating Type
 To create a type, first enter a type name, and attribute names to that type. Add attribute names by clicking "+" icon next to the text field. Add attribute names one by one, or separating attributes with ","s. You can delete attribute names by clicking "-" icon next to the text field. Once everything is done, click "Create Type" button and the type is created. 
 
 ![Screenshot (404) copy](https://user-images.githubusercontent.com/73349492/173239224-4423fa04-3407-4c06-abcf-74b88049ae65.png)
 
-### asd
-You can see your types by searching "type" to the search bar in the main page, or by clicking "Types" Titled Pane in the left side of the main page.
+
+
+## Editing/Deleting Type
+
+sdasddasd
 
 # Items
+Item's are more spesific than types. You add items to their types. For example "Spider Man" is an item for "Movies" type. Item's attribute values should associate with their respected type.
 
-Click to the create item tab, or click to the Create menu from the menu bar, and select "Create Item" option. On the left side of the page,first select a type, then enter a name for the item. Then attribute values by clicking "+" icon next to the text field. The user can delete attribute names by clicking "-" icon next to the text field. Once everything is done, click "Create Item" button and the item is created.
+You can see your items by searching "item" to the search bar in the main page, or by clicking their respected types titled pane in the left side of the main page.
+
+## Creating Item
+First select a type, then enter a name for the item. Then attribute values by clicking "+" icon next to the text field. You can delete attribute names by clicking "-" icon next to the text field. Once everything is done, click "Create Item" button and the item is created.
+
+![Screenshot (405)](https://user-images.githubusercontent.com/73349492/173239718-0bdb0254-1579-45ec-a12d-aa2be9e06d20.png)
 
