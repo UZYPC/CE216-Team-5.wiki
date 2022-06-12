@@ -8,8 +8,18 @@ This catalog program provides you many options such as categorizing your items b
 
 
 # Main screen 
-
--In the right there are titled Panes where you can see created types and tags. If you click them, titled pane expends and show their item if they have any.
+In main screen you can search for everything you created, filter items by their tags, export your data and save everything you did. In the right there are titled Panes where you can see created types and tags. If you click them, titled pane expends and show their item if they have any.
 
 ![Screenshot (403)](https://user-images.githubusercontent.com/73349492/173194994-1c0e3e4b-d85d-4300-b7d9-52711623337b.png)
+
+
+# Types
+
+Types are general names for their items. For example Books, CDs, DVDs, Movies etc. Every type must have at least one attribute name. These attribute names will associate with types items. For example "Movies" type has attributes such as "Movie Company", "Movie Director", "Movie Type"," Release Date" etc. Once user decides to add items to the "Movies" type, they must associate their items attribute values with types attributes. 
+
+To create a type, first enter a type name, and attribute names to that type. Add attribute names by clicking "+" icon next to the text field. Add attribute names one by one, or separating attributes with ","s. You can delete attribute names by clicking "-" icon next to the text field. Once everything is done, click "Create Type" button and the type is created. 
+
+![Screenshot (404) copy](https://user-images.githubusercontent.com/73349492/173239224-4423fa04-3407-4c06-abcf-74b88049ae65.png)
+
+You can see your types by searching "type" to the search bar in the main page, or by clicking "Types" Titled Pane in the left side of the main page.
 
